@@ -127,7 +127,7 @@ def prepare_dfs(df_Economics, indexed_on='Scn_ID', neg=False, include_avoided=Fa
     new_indices = []
     [new_indices.append(tuple(idx.split("_", 1))) for idx in indices]
 
-    energy_layers = ['Electricity', 'Heat', 'Oil', 'NaturalGas', 'Gasoline', 'Wood', 'Hydrogen', 'Biomethane', 'Data']
+    energy_layers = ['Electricity', 'Heat', 'Oil', 'NaturalGas', 'Gasoline', 'Wood', 'Hydrogen', 'Biomethane', 'Data', 'CH4']
 
     for i, tup in enumerate(new_indices):
         for energy in energy_layers:

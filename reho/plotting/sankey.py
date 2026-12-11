@@ -209,7 +209,8 @@ def df_sankey(df_Results, label='EN_long', color='ColorPastel', precision=2, uni
         'NG_Boiler', 'OIL_Boiler', 'WOOD_Stove', 'ThermalSolar', 'ElectricalHeater_DHW', 'ElectricalHeater_SH', 'ElectricalHeater_other',
         'DataHeat_DHW', 'DataHeat_SH', 'HeatPump_Air','HeatPump_Waste_heat', 'HeatPump_Geothermal', 'HeatPump_Lake', 'HeatPump_DHN',
         'AirConditioner', 'NG_Boiler_district', 'NG_Cogeneration_district', 'HeatPump_Geothermal_district',
-        'DHN_hex', 'rSOC', 'MTR', 'ETZ', 'FC', 'rSOC_district', 'MTR_district', 'ElectricalHeater_other_district','Datacenter_district', 'ORC_DC_district', 'ICE_district'
+        'DHN_hex', 'rSOC', 'MTR', 'ETZ', 'FC', 'rSOC_district', 'MTR_district', 'ElectricalHeater_other_district','Datacenter_district', 'ORC_DC_district', 'ICE_district',
+        'CHP_ICE', 'CHP_ICE_CC', 'CHP_rSOC'
     ]
 
     # Services that can be provided by the devices: ['SH', 'DHW', 'Cooling', 'rSOC_heat']
@@ -357,6 +358,16 @@ def df_sankey(df_Results, label='EN_long', color='ColorPastel', precision=2, uni
                 ('Electrical_consumption', 'CH4_storage_IP', 'Electricity', 'CH4_storage_IP', 'Demand_MWh', False, None, 0, 1),
                 ('Electrical_consumption', 'CH4_storage_IP', 'Electricity', 'CH4_storage_IP_district', 'Demand_MWh', False, None, 0, 1),
             ]
+        },
+        'CH4': {
+            'flows': [
+                # CH4 layer of the building CHPs (chp.mod): CH4 bought / sold and CH4 burnt in each CHP
+                ('CH4_import', 'CH4', 'Network', 'Supply_MWh', False, None, 0, 1),
+                ('CH4', 'CH4_export', 'Network', 'Demand_MWh', False, None, 0, 1),
+                ('CH4', 'CHP_ICE', 'CHP_ICE', 'Demand_MWh', False, None, 0, 1),
+                ('CH4', 'CHP_ICE_CC', 'CHP_ICE_CC', 'Demand_MWh', False, None, 0, 1),
+                ('CH4', 'CHP_rSOC', 'CHP_rSOC', 'Demand_MWh', False, None, 0, 1),
+            ],
         },
         'CO2': {
             'electricity_consumption': [

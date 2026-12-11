@@ -150,6 +150,8 @@ class SubProblem:
             ampl.read('electrical_heater.mod')
         if 'NG_Boiler' in self.infrastructure_sp.UnitTypes:
             ampl.read('ng_boiler.mod')
+        if 'CHP' in self.infrastructure_sp.UnitTypes:
+            ampl.read('chp.mod')
         if 'OIL_Boiler' in self.infrastructure_sp.UnitTypes:
             ampl.read('oil_boiler.mod')
         if 'WOOD_Stove' in self.infrastructure_sp.UnitTypes:

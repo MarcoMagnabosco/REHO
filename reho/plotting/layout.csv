@@ -61,6 +61,12 @@ MTR,Methanator,Methanator,Methanator,#9f8753,darkyellow
 MTR_district,District Methanator,Methanator,Methanator (district),#9f8753,darkyellow
 FC,Fuel Cell,Fuel Cell,Fuel Cell,#00008B,darkblue
 ETZ,Electrolyzer,Electrolyzer,Electrolyzer,#00008B,darkblue
+CH4,CH4 grid,CH4,Réseau CH4,#D7B652,darkyellow
+CH4_import,CH4 import,CH4 in,CH4 (import),#D7B652,darkyellow
+CH4_export,CH4 export,CH4 out,CH4 (export),#D7B652,darkyellow
+CHP_ICE,CHP engine (ICE),CHP ICE,Cogénération moteur,#8B4513,saddlebrown
+CHP_ICE_CC,CHP engine with CO2 capture,CHP ICE CC,Cogénération moteur avec capture CO2,#D2691E,chocolate
+CHP_rSOC,CHP fuel cell (rSOC),CHP rSOC,Cogénération pile à combustible,#4B0082,indigo
 ,,,,,
 Battery,Battery,Bat,Batterie,#A57300,lightblue
 Battery_district,District battery,Bat,Batterie (district),#A57300,lightblue
